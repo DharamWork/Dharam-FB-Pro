@@ -4,20 +4,15 @@
     "total_views": 0,
     "total_reels_published": 46,
     "total_playable_stock": 0,
-    "last_sync": "2026-12-03 20:50:46 UTC",
+    "last_sync": "2026-12-04 02:07:57 UTC",
     "next_slot": {
-      "name": "Slot 3 (Evening)",
-      "est": "05:00 PM EST",
-      "target_iso": "2026-12-03T21:00:00+00:00",
-      "seconds_left": 553
+      "name": "Slot 1 (Morning)",
+      "est": "09:00 AM EST",
+      "target_iso": "2026-12-04T13:00:00+00:00",
+      "seconds_left": 39122
     }
   },
   "daily_analytics": [
-    {
-      "date": "2026-11-27",
-      "label": "Nov 27",
-      "uploads": 0
-    },
     {
       "date": "2026-11-28",
       "label": "Nov 28",
@@ -46,6 +41,11 @@
     {
       "date": "2026-12-03",
       "label": "Dec 03",
+      "uploads": 0
+    },
+    {
+      "date": "2026-12-04",
+      "label": "Dec 04",
       "uploads": 0
     }
   ],
