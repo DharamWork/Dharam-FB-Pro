@@ -4,20 +4,15 @@
     "total_views": 0,
     "total_reels_published": 46,
     "total_playable_stock": 0,
-    "last_sync": "2026-12-08 23:55:46 UTC",
+    "last_sync": "2026-12-09 00:29:30 UTC",
     "next_slot": {
       "name": "Slot 4 (Night)",
       "est": "09:30 PM EST",
       "target_iso": "2026-12-09T01:30:00+00:00",
-      "seconds_left": 5653
+      "seconds_left": 3629
     }
   },
   "daily_analytics": [
-    {
-      "date": "2026-12-02",
-      "label": "Dec 02",
-      "uploads": 0
-    },
     {
       "date": "2026-12-03",
       "label": "Dec 03",
@@ -46,6 +41,11 @@
     {
       "date": "2026-12-08",
       "label": "Dec 08",
+      "uploads": 0
+    },
+    {
+      "date": "2026-12-09",
+      "label": "Dec 09",
       "uploads": 0
     }
   ],
