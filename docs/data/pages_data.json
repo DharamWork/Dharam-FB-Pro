@@ -4,12 +4,12 @@
     "total_views": 0,
     "total_reels_published": 46,
     "total_playable_stock": 0,
-    "last_sync": "2026-12-10 06:43:20 UTC",
+    "last_sync": "2026-12-10 09:10:35 UTC",
     "next_slot": {
       "name": "Slot 1 (Morning)",
       "est": "09:00 AM EST",
       "target_iso": "2026-12-10T13:00:00+00:00",
-      "seconds_left": 22599
+      "seconds_left": 13764
     }
   },
   "daily_analytics": [
