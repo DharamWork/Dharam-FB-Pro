@@ -4,12 +4,12 @@
     "total_views": 0,
     "total_reels_published": 46,
     "total_playable_stock": 0,
-    "last_sync": "2026-12-20 14:00:05 UTC",
+    "last_sync": "2026-12-20 17:37:45 UTC",
     "next_slot": {
-      "name": "Slot 2 (Mid-Day)",
-      "est": "01:00 PM EST",
-      "target_iso": "2026-12-20T17:00:00+00:00",
-      "seconds_left": 10794
+      "name": "Slot 3 (Evening)",
+      "est": "05:00 PM EST",
+      "target_iso": "2026-12-20T21:00:00+00:00",
+      "seconds_left": 12134
     }
   },
   "daily_analytics": [
